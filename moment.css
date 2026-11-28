@@ -1,0 +1,236 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* SMOOTH SCROLL */
+html {
+    scroll-behavior: smooth;
+}
+
+/* BACKGROUND GRADIENT */
+body {
+    background:
+        linear-gradient(
+            rgba(59, 10, 10, 0.55),
+            rgba(90, 20, 20, 0.55),
+            rgba(122, 31, 31, 0.55)
+        ),
+        url("suntuk.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    color: #f2f2f2;
+}
+
+/* ===== HEADER MOMENT ===== */
+.header-moment {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    background: rgba(128, 0, 32, 0.55); /* maroon transparan */
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* Container */
+.header-moment-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 16px 32px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Logo */
+.logo-moment {
+    font-size: 20px;
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: 1px;
+}
+
+.logo-moment span {
+    display: block;
+    font-size: 13px;
+    font-weight: 400;
+    color: #f3c6c6;
+    margin-top: 4px;
+}
+
+/* Navigation */
+.header-nav {
+    display: flex;
+    gap: 30px;
+}
+
+.header-nav a {
+    position: relative;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    color: #ffffff;
+
+    padding: 6px 0;
+    transition: all 0.3s ease;
+}
+
+/* Hover underline effect */
+.header-nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+
+    width: 0;
+    height: 2px;
+    background: #f3c6c6;
+    transition: width 0.3s ease;
+}
+
+.header-nav a:hover::after {
+    width: 100%;
+}
+
+.header-nav a:hover {
+    color: #f3c6c6;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .header-moment-container {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .header-nav {
+        gap: 20px;
+    }
+
+    .logo-moment {
+        text-align: center;
+    }
+}
+
+
+.section {
+    min-height: 100vh;
+    padding: 60px 90px;
+}
+
+.glass {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 20px;
+    background: rgba(128, 0, 32, 0.25);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.glass h2 {
+    text-align: center;
+    color: #fff;
+    margin-bottom: 25px;
+    letter-spacing: 2px ;
+}
+
+/* GRID FOTO 4x3 */
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.photo-grid img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.photo-grid img:hover {
+    transform: scale(1.05);
+}
+
+/* SECTION PESAN */
+.message {
+    text-align: center;
+    color: #fff;
+}
+
+.message p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(68, 0, 0, 0.3);
+    font-size: 14px;
+}
+.footer p {
+    color: #ddd;
+}
+
+.message-card {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px;
+    border-radius: 20px;
+    background: linear-gradient(
+        135deg,
+        rgba(122, 31, 31, 0.9),
+        rgba(80, 18, 18, 0.9)
+    );
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+    transition: all 0.35s ease;
+}
+
+.message-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.7);
+}
+
+.message-text {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #f0eaea;
+    margin-bottom: 18px;
+    text-align: center;
+}
+
+.message-sign {
+    display: block;
+    margin-top: 25px;
+    text-align: right;
+    font-style: italic;
+    color: #ffdede;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .photo-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .photo-grid {
+        grid-template-columns: 1fr;
+    }
+}
