@@ -1,3 +1,110 @@
+
+/* ==================================
+   PERSONAL DEVELOPER HUB
+   NAVBAR DESIGN
+================================== */
+
+:root {
+    --bg-dark: #10090c;
+    --maroon: #8f173e;
+    --maroon-light: #c52d5b;
+    --pink-soft: #e9a8bd;
+
+    --text-main: #f8edf1;
+    --text-muted: #c6afb8;
+
+    --border-color: rgba(214, 93, 132, 0.22);
+}
+
+.site-header {
+    posiion: sticky;
+    top: 0;
+    z-index: 1000;
+
+    background: rgba(16, 9, 12, 0.88);
+    background-filter: blur(18px);
+
+    border-bottom: 1px solid var(--border-color);
+}
+
+.nav-container {
+    max-width: 1250px;
+    margin: auto;
+    padding: 18px 35px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+
+/* BRAND */
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    text-decoration: none;
+    color: white;
+}
+
+.brand-logo {
+    width: 43px;
+    height: 43px;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 12px;
+
+    background: linear-gradient(
+        135deg,
+        var(--maroon-light),
+        #570d2b
+    );
+
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.brand-name {
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.brand-name small {
+    display: block;
+    margin-top: 3px;
+
+    font-size: 11px;
+    font-weight: 400;
+    color: var(--text-muted);
+}
+
+
+/* MAIN NAVIGATION */
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: var(--text-muted);
+
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    color: white;
+}
+
 /* RESET */
 * {
     margin: 0;
