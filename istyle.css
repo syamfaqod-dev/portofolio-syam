@@ -275,10 +275,69 @@ body {
     margin-bottom: 28px;
 }
 
-.hero-desc {
-    font-size: 17px;
-    color: #e6d3d3;
-    margin-bottom: 25px;
+
+
+/* ================================
+   HERO BUTTONS / CTA
+================================ */
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 30px;
+}
+
+/* PRIMARY BUTTON */
+.btn-primary {
+    display: inline-block;
+    padding: 14px 25px;
+
+    background: var(--maroon);
+    color: var(--text-main);
+
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+
+    border: 1px solid var(--maroon);
+    border-radius: 10px;
+
+    transition: all 0.3s ease;
+}
+
+/* PRIMARY BUTTON HOVER */
+.btn-primary:hover {
+    background: var(--maroon-light);
+    border-color: var(--maroon-light);
+    transform: translateY(-4px);
+
+    box-shadow: 0 8px 20px rgba(197, 45, 91, 0.3);
+}
+
+/* OUTLINE BUTTON */
+.btn-outline {
+    display: inline-block;
+    padding: 14px 25px;
+
+    background: transparent;
+    color: var(--pink-soft);
+
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+
+    border: 1px solid var(--maroon-light);
+    border-radius: 10px;
+
+    transition: all 0.3s ease;
+}
+
+/* OUTLINE BUTTON HOVER */
+.btn-outline:hover {
+    background: rgba(143, 23, 62, 0.2);
+    color: var(--text-main);
+    transform: translateY(-4px);
 }
 
 
