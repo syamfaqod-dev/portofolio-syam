@@ -228,8 +228,51 @@ body {
 
 
 .hero-text h1 {
-    font-size: 48px;
-    margin-bottom: 15px;
+    font-size: 52px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin: 18px 0 12px;
+    color: var(--text-main);
+}
+
+.hero-text h1 span {
+    display: block;
+    color: war(--pink-soft);
+}
+
+.hero-text h2 {
+    font-size: 21px;
+    font-weight: 500;
+    color: var(--text-muted);
+    margin-bottom: 20px;
+}
+
+.hero-text h2 span {
+    color: var(--maroon-light);
+    font-weight: 700;
+}
+
+/* INTRO LABEL */
+.hero-label {
+    display: inline-block;
+    padding: 9px 16px;
+    border: 1px solid var(--border-color);
+    border-radius: 30px;
+
+    color: var(--pink-soft);
+    background: rgba(143, 23, 62, 0.15);
+
+    font-size: 13px;
+    letter-spacing: 0.5px;
+}
+
+/* HERO DESCRIPTION */
+.hero-desc {
+    max-width: 540px;
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--text-muted);
+    margin-bottom: 28px;
 }
 
 .hero-desc {
