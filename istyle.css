@@ -17,7 +17,7 @@
 }
 
 .site-header {
-    posiion: sticky;
+    position: sticky;
     top: 0;
     z-index: 1000;
 
@@ -126,7 +126,7 @@ body {
             rgba(90, 20, 20, 0.55),
             rgba(122, 31, 31, 0.55)
         ),
-        url("PinDown.jpg");
+        url('assets/images/PinDown.jpg');
 
     background-size: cover;
     background-position: center;
